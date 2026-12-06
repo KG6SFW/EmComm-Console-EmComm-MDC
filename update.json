@@ -1,6 +1,0 @@
-{
-  "version": "1.35.1",
-  "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-Console/refs/heads/main/EmComm-Console-1.35.1.exe",
-  "notes": "1.35.1\n- Settings: About and updates now works and looks like EmComm-View: its own card after Connections, a banner under the top bar when a new version is out (Install and restart / Dismiss), and Roll back asks you to click twice.\n- File names carry the version (EmComm-Console-1.35.1-Setup.exe, EmComm-Console-1.35.1.exe).\n- Map: one MDC / All APRS button.",
-  "sha256": "409447d47025852a0dccb3f72ebb13d7b855759796cc437025366d911a09e18f"
-}
