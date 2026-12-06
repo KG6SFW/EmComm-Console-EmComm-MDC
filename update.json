@@ -1,6 +1,0 @@
-{
-  "version": "1.35.0",
-  "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-Console/refs/heads/main/EmComm-Console.exe",
-  "notes": "1.35.0\n- Settings: new About and updates section. Checks for new versions (also when the app opens), installs them with one click and keeps the previous version for Roll back.\n- Map: the All APRS and MDC buttons are now one button that switches between MDC stations and every APRS station heard.",
-  "sha256": "741f613ecf74aa1a21815bf4870a8328ea7a0604423559d1ae3d666bc11e1431"
-}
