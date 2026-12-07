@@ -1,0 +1,14 @@
+{
+  "EmComm-Console": {
+    "version": "1.55.0",
+    "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-Console-EmComm-MDC/refs/heads/main/EmComm-Console-1.55.0.exe",
+    "notes": "1.55.0\n- Importing a CSV file into Settings \u203a Units, Contacts or Frequencies asks whether to replace the current list (only the imported ones are kept) or add to it.\n- Fixed: a rare error when Settings was reopened right after changing the address search area.\n- 1.54.0: Address search area in Settings \u203a Maps.",
+    "sha256": "fa84005daf52d225eef0ea2a85781529735b8461884ba617efe37c013fff08fe"
+  },
+  "EmComm-MDC": {
+    "version": "1.28.0",
+    "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-Console-EmComm-MDC/refs/heads/main/EmComm-MDC-1.28.0.exe",
+    "notes": "1.28.0\n- EMERGENCY button under the top bar, as in EmComm-View: a 10-second countdown you can cancel or confirm, then an EMERGENCY beacon (Mic-E Emergency with your position) on every connection that can transmit, the result with Send again, and the 911 reminder.\n- 1.27.0: The remark line is above the remarks.",
+    "sha256": "895dc31f353908dad6d4dc46050fb2da1e628e6f0d3d26e655faa9755f5241ac"
+  }
+}
