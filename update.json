@@ -1,0 +1,14 @@
+{
+  "EmComm-Console": {
+    "version": "1.54.0",
+    "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-Console-EmComm-MDC/refs/heads/main/EmComm-Console-1.54.0.exe",
+    "notes": "1.54.0\n- Settings \u203a Maps \u203a Address search area: tick the states (and, in each, the counties) where addresses are looked up, or only the United States. Task locations, Look up address and the suggestions while typing then only find addresses there.\n- 1.53.0: The map window no longer pops back into the main window while it is open.",
+    "sha256": "28365fd2a0cedca199dff4f114b803a2c8a8dc5cf21bce9cdd83d0ba57c027a0"
+  },
+  "EmComm-MDC": {
+    "version": "1.28.0",
+    "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-Console-EmComm-MDC/refs/heads/main/EmComm-MDC-1.28.0.exe",
+    "notes": "1.28.0\n- EMERGENCY button under the top bar, as in EmComm-View: a 10-second countdown you can cancel or confirm, then an EMERGENCY beacon (Mic-E Emergency with your position) on every connection that can transmit, the result with Send again, and the 911 reminder.\n- 1.27.0: The remark line is above the remarks.",
+    "sha256": "895dc31f353908dad6d4dc46050fb2da1e628e6f0d3d26e655faa9755f5241ac"
+  }
+}
