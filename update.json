@@ -1,0 +1,14 @@
+{
+  "EmComm-Console": {
+    "version": "1.62.0",
+    "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-Console-EmComm-MDC/refs/heads/main/EmComm-Console-1.62.0.exe",
+    "notes": "1.62.0\n- Radio connection now lists every TNC EmComm-View 2.6.40 supports: KISS over TCP, KISS serial, Bluetooth LE, Mobilinkd TNC4 (USB/Bluetooth COM port or Bluetooth LE), Byonics TinyTrak4, and Kantronics TNCs in terminal mode (KPC-3 Plus, KPC-3, KPC-9612 Plus, KPC-9612, KPC-4, KAM XL, KAM'98, KAM Plus, KAM, KPC-1/2/2400), with each TNC's settings saved and put back on disconnect.\n- 1.61.0: Bluetooth LE tracker connection.",
+    "sha256": "6125ec1522f31e3cb14ffe779ea431cdfff5e7b607560d2ff95c1fefbd2def03"
+  },
+  "EmComm-MDC": {
+    "version": "1.34.0",
+    "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-Console-EmComm-MDC/refs/heads/main/EmComm-MDC-1.34.0.exe",
+    "notes": "1.34.0\n- Radio connection now lists every TNC EmComm-View 2.6.40 supports: KISS over TCP, KISS serial, Bluetooth LE, Mobilinkd TNC4, Byonics TinyTrak4, and Kantronics TNCs in terminal mode (KPC-3 Plus, KPC-3, KPC-9612 Plus, KPC-9612, KPC-4, KAM XL, KAM'98, KAM Plus, KAM, KPC-1/2/2400).\n- 1.33.0: Bluetooth LE tracker connection.",
+    "sha256": "af6ab306035ff48780627ecb2c24e0653abeefe4cb883a5f67f8480791599653"
+  }
+}
